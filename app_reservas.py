@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# DATABASE_URL="postgresql://app_reservas:trocar_senha@localhost/reservas" python3 app_reservas.py
+
 import os
 from datetime import date, datetime
 

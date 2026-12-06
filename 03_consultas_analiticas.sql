@@ -1,5 +1,8 @@
 -- Faz JOIN entre sala e reserva filtrando reservas ativas, agrupa por sala somando as horas (extract epoch / 3600)
 -- e calculando a média de participantes, e usa HAVING para manter apenas salas com mais de 520 reservas.
+
+-- sudo -u postgres psql -d reservas < 03_consultas_analiticas.sql
+
 SELECT s.nome                                                     AS sala,
        s.tipo,
        s.capacidade,
