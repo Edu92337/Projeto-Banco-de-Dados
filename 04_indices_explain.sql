@@ -1,4 +1,7 @@
 -- Atualiza as estatísticas da tabela reserva para o planejador antes da medição inicial.
+-- sudo -u postgres psql -d reservas < 04_indices_explain.sql
+
+
 ANALYZE reserva;
 
 -- Mede o plano e o tempo real (ANTES dos índices) buscando todas as reservas ativas do usuário 10;
