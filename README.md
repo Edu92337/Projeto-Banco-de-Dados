@@ -17,7 +17,7 @@ A aplicação atua apenas como interface de entrada e exibição: todas as regra
 | [05_roteiro_concorrencia_e_analise.md](05_roteiro_concorrencia_e_analise.md) | Resultados reais da análise de índices e roteiro passo a passo de concorrência com 2 sessões simultâneas. |
 | [app_reservas.py](app_reservas.py) | Aplicação CLI com 4 funcionalidades (`Listar agenda`, `Criar reserva`, `Cancelar reserva`, `Relatório de ocupação mensal`). |
 | [modelagem_der_3fn_reserva_salas.pdf](modelagem_der_3fn_reserva_salas.pdf) | DER conceitual, DER lógico e justificativa formal da 3FN. |
-| [projeto 2026.2.pdf](projeto%202026.2.pdf) | Especificação completa do projeto. |
+
 
 ---
 
